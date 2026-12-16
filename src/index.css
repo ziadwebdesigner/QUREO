@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #f5f6f4;
+  --bg-card: #ffffff;
+  --bg-inset: #edf0ec;
+  --bg-inset-hover: #e3e8e1;
+  --bg-receipt-head: #0b5e46;
+  --text-primary: #101820;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-primary: #0b5e46;
+  --accent-primary-soft: rgba(11, 94, 70, 0.08);
+  --accent-primary-border: rgba(11, 94, 70, 0.28);
+  --accent-amber: #b45309;
+  --accent-amber-soft: rgba(180, 83, 9, 0.09);
+  --accent-amber-border: rgba(180, 83, 9, 0.28);
+  --accent-wa: #168a4b;
+  --accent-wa-dark: #0f6e3b;
+  --border-subtle: rgba(16, 24, 32, 0.09);
+  --border-medium: rgba(16, 24, 32, 0.16);
+  --shadow-card: 0 4px 20px rgba(16, 24, 32, 0.045);
+  --shadow-stage: 0 14px 34px rgba(11, 94, 70, 0.1);
+}
+
+.dark {
+  --bg-page: #0e1318;
+  --bg-card: #151c24;
+  --bg-inset: #1d2630;
+  --bg-inset-hover: #26313e;
+  --bg-receipt-head: #113a2e;
+  --text-primary: #edf2f7;
+  --text-secondary: #a8b5c4;
+  --text-muted: #7f8ea0;
+  --accent-primary: #34d399;
+  --accent-primary-soft: rgba(52, 211, 153, 0.11);
+  --accent-primary-border: rgba(52, 211, 153, 0.34);
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: rgba(245, 158, 11, 0.12);
+  --accent-amber-border: rgba(245, 158, 11, 0.34);
+  --accent-wa: #1a9b56;
+  --accent-wa-dark: #137943;
+  --border-subtle: rgba(237, 242, 247, 0.09);
+  --border-medium: rgba(237, 242, 247, 0.16);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-stage: 0 14px 34px rgba(0, 0, 0, 0.36);
+}
+
+html {
+  font-size: 15px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.62;
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 220ms cubic-bezier(0.22, 1, 0.36, 1), color 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Alexandria", "IBM Plex Sans Arabic", "Segoe UI", sans-serif;
+}
+
+.ltr-inline {
+  font-family: "Plus Jakarta Sans", "Alexandria", system-ui, sans-serif;
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.ambient-mesh {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background-image:
+    radial-gradient(560px circle at 92% 4%, rgba(11, 94, 70, 0.055), transparent 62%),
+    radial-gradient(480px circle at 8% 82%, rgba(180, 83, 9, 0.045), transparent 62%);
+}
+
+.dark .ambient-mesh {
+  background-image:
+    radial-gradient(560px circle at 92% 4%, rgba(52, 211, 153, 0.065), transparent 62%),
+    radial-gradient(480px circle at 8% 82%, rgba(245, 158, 11, 0.04), transparent 62%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
