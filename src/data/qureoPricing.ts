@@ -45,8 +45,8 @@ export interface QuickPreset {
 
 import heroImage from '../assets/images/academic_coding_hero_1796138225912.jpg';
 
-export const WHATSAPP_NUMBER_LOCAL = '+39 330 028 5226';
-export const WHATSAPP_NUMBER_INTL = '393300285226';
+export const WHATSAPP_NUMBER_LOCAL = '01551050507';
+export const WHATSAPP_NUMBER_INTL = '201551050507';
 export const HERO_IMAGE_PATH = heroImage;
 
 export const GRADES: Record<GradeId, GradeOption> = {

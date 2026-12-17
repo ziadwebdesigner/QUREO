@@ -7,6 +7,7 @@ import {
   PLATFORMS,
   TRACK_LIST,
   TRACKS,
+  WHATSAPP_NUMBER_LOCAL,
   buildOrderMessage,
   buildWhatsAppUrl,
   calculateOrderPricing,
@@ -605,7 +606,7 @@ export function OrderStudio({
                     <div className="rounded-xl bg-[var(--bg-inset)] border border-[var(--border-subtle)] p-3.5">
                       <div className="flex items-center justify-between gap-2 mb-1.5 text-[11px] font-medium text-[var(--text-muted)]">
                         <span>الرسالة الجاهزة للدردشة</span>
-                        <span className="ltr-inline num-tabular">+39 330 028 5226</span>
+                        <span className="ltr-inline num-tabular">{WHATSAPP_NUMBER_LOCAL}</span>
                       </div>
                       <pre className="whitespace-pre-wrap font-sans text-xs leading-relaxed text-[var(--text-primary)]">
                         {preparedMessage}

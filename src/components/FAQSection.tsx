@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
+import { WHATSAPP_NUMBER_LOCAL } from '../data/qureoPricing';
 
 interface FaqItem {
   id: string;
@@ -30,7 +31,7 @@ const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-how',
     question: 'كيف يتم تأكيد الحجز وإرسال الطلب؟',
     answer:
-      'بعد اختيار الصف والنظام والمواد، اضغط على زر "ابعت على واتساب دلوقتي" لتفتح محادثة واتساب مباشرة مع الرقم +39 330 028 5226 وبها كل تفاصيل طلبك جاهزة للإرسال.',
+      `بعد اختيار الصف والنظام والمواد، اضغط على زر "ابعت على واتساب دلوقتي" لتفتح محادثة واتساب مباشرة مع الرقم ${WHATSAPP_NUMBER_LOCAL} وبها كل تفاصيل طلبك جاهزة للإرسال.`,
   },
 ];
 
